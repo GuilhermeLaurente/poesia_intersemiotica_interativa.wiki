@@ -1,6 +1,6 @@
 ## Imersão Artéria
-### Poesia Intersemiótica, Interativa e Pulsante
+## Poesia Intersemiótica, Interativa e Pulsante
 
-#### Resumo
+### Resumo
 
-#### Palavras chave
+### Palavras chave
