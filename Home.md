@@ -1,5 +1,3 @@
-# **P**   
-oesia   
-### **I**   
-ntersemiotica   
+# **P**   oesia   
+### **I**   ntersemiotica   
 nterativa
