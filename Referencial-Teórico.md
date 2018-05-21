@@ -1,0 +1,1 @@
+_elenca os principais autores e teorias base para o artigo/pesquisa_
