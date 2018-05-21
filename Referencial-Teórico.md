@@ -6,11 +6,11 @@ _[[Omar Khouri|Omar Khouri]]_
 
 
 ### Teses
-* Espaço e poesia na comunicação em meio digital
+* Espaço e poesia na comunicação em meio digital   
 _Ana Paula Ferreira_
-* Literatura brasileira: do átomo ao bit
+* Literatura brasileira: do átomo ao bit   
 _Roseli Gimenes_
-* Arte transmídia na era digital
+* Arte transmídia na era digital    
 _Martha Carrer Cruz Gabriel_
 ### Dissertações
 ### Artigos
