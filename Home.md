@@ -1,4 +1,4 @@
-## Imersão Artéria    Poesia Intersemiótica, Interativa e Pulsante
+## _Imersão Artéria_ - Poesia Intersemiótica, Interativa e Pulsante
 
 ### Resumo
 
