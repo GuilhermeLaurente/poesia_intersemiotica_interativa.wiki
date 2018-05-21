@@ -9,7 +9,7 @@ _[[Omar Khouri|Omar Khouri]]_
 ### Dissertações
 ### Artigos
 * POESIA VISUAL E DESIGN GRÁFICO: conexões   
-_Amanda Tharen Marcondes Rezende_
+_Amanda Tharen Marcondes Rezende_   
 _Cassia Leticia Carrara Domiciano_
 ### Revistas
 ### Sites e blogs
