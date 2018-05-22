@@ -61,6 +61,7 @@ _[Revista FronteiraZ](https://www.youtube.com/channel/UCM3Q_mD3xRXVkfxTHh2kPQg/f
 _[Revista FronteiraZ](https://www.youtube.com/channel/UCM3Q_mD3xRXVkfxTHh2kPQg/featured)_   
 * [[Fronteiraz 18 - Lucio Agra - Poesia digital e outras artes: a performance|Fronteiraz 18 - Lucio Agra - Poesia digital e outras artes: a performance]]   
 _[Revista FronteiraZ](https://www.youtube.com/channel/UCM3Q_mD3xRXVkfxTHh2kPQg/featured)_   
-
+* [Poesia concreta, poesia no meio digital e tecnologia](http://www.videoconferencia.cce.ufsc.br/index.php?option=com_flexicontent&view=items&cid=84&id=1792)   
+_PROF. DR. Alamir Corrêa_
 * [[Paulo Franchetti: «A poesia concreta e a questão da técnica»|Paulo Franchetti: «A poesia concreta e a questão da técnica»]]   
 _[Instituto de Estudos Brasileiros FLUC](https://www.youtube.com/channel/UCk7hl_CH48OrD27FzetiICQ)_   
