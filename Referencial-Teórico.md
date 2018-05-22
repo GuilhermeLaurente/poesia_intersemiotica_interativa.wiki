@@ -63,4 +63,4 @@ _[Revista FronteiraZ](https://www.youtube.com/channel/UCM3Q_mD3xRXVkfxTHh2kPQg/f
 _[Revista FronteiraZ](https://www.youtube.com/channel/UCM3Q_mD3xRXVkfxTHh2kPQg/featured)_   
 
 * [[Paulo Franchetti: «A poesia concreta e a questão da técnica»|Paulo Franchetti: «A poesia concreta e a questão da técnica»]]   
-_Instituto de Estudos Brasileiros FLUC_   
+_[Instituto de Estudos Brasileiros FLUC](https://www.youtube.com/channel/UCk7hl_CH48OrD27FzetiICQ)_   
