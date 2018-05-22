@@ -42,5 +42,10 @@ _Flaviano Maciel Vieira_
 * Artéria 40 anos - revista de poesia (Catálogo SP)   
 _[Espaço Líquido](https://issuu.com/espacoliquido/docs/a40_catalogo-sp_web)_
 ### Sites e blogs
-* [http://www.musarara.com.br/poesia-visual-ou-intersemiotica](http://www.musarara.com.br/poesia-visual-ou-intersemiotica)
+* [http://www.musarara.com.br/poesia-visual-ou-intersemiotica](http://www.musarara.com.br/poesia-visual-ou-intersemiotica)   
+_[[Omar Khouri|Omar Khouri]]_   
+* [https://apoesiavisual.wordpress.com/](https://apoesiavisual.wordpress.com/)   
+_Amanda Tharen Marcondes Rezende_   
 ### Vídeos
+* [["Futuros Possíveis - Arte, Museus e Arquivos Digitais" livro de Giselle Beiguelman - Metrópolis|"Futuros Possíveis - Arte, Museus e Arquivos Digitais" livro de Giselle Beiguelman - Metrópolis]]   
+_TV Cultura Digital_
