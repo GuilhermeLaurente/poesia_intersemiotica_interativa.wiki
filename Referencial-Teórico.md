@@ -40,7 +40,11 @@ _Flaviano Maciel Vieira_
   
 ### Revistas
 * Artéria 40 anos - revista de poesia (Catálogo SP)   
-_[Espaço Líquido](https://issuu.com/espacoliquido/docs/a40_catalogo-sp_web)_
+_[Espaço Líquido](https://issuu.com/espacoliquido/docs/a40_catalogo-sp_web)_   
+* [Revista Transluminura ](https://issuu.com/casadasrosas/docs/transluminuraok1)   
+_Casa das Rosas - Espaço Haroldo de Campos de Poesia e Literatura_   
+* [Revista ctrl verso ](https://issuu.com/casadasrosas/docs/revista-ctrl-verso)   
+_Casa das Rosas - Espaço Haroldo de Campos de Poesia e Literatura_   
 ### Sites e blogs
 * [http://www.musarara.com.br/poesia-visual-ou-intersemiotica](http://www.musarara.com.br/poesia-visual-ou-intersemiotica)   
 _[[Omar Khouri|Omar Khouri]]_   
