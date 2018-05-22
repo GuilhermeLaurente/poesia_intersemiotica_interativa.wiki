@@ -52,15 +52,15 @@ _TV Cultura Digital_
 * [[Fábio Vieira - Poesia digital|Fábio Vieira - Poesia digital]]   
 _Café Filosófico TVU_   
 * [[FronteiraZ 18 - Lucio Agra - O futuro da poesia digital|Fronteiraz 18 - Lucio Agra - O futuro da poesia digital]]   
-_Revista FronteiraZ_   
+_[[Revista FronteiraZ|Revista FronteiraZ]]_   
 * [[Fronteiraz 18 - Lucio Agra - Poesia Concreta e Poesia Digital|Fronteiraz 18 - Lucio Agra - Poesia Concreta e Poesia Digital]]   
-_Revista FronteiraZ_
+_[[Revista FronteiraZ|Revista FronteiraZ]]_   
 * [[Fronteiraz 18 - Lucio Agra - Estética, poética e ética no meio digital|Fronteiraz 18 - Lucio Agra - Estética, poética e ética no meio digital]]   
-_Revista FronteiraZ_
+_[[Revista FronteiraZ|Revista FronteiraZ]]_   
 * [[Fronteiraz 18 - Lucio Agra - Poesia digital: tecnologia e estratégias de produção|Fronteiraz 18 - Lucio Agra - Poesia digital: tecnologia e estratégias de produção]]   
-_Revista FronteiraZ_   
+_[[Revista FronteiraZ|Revista FronteiraZ]]_    
 * [[Fronteiraz 18 - Lucio Agra - Poesia digital e outras artes: a performance|Fronteiraz 18 - Lucio Agra - Poesia digital e outras artes: a performance]]   
-_Revista FronteiraZ_   
+_[[Revista FronteiraZ|Revista FronteiraZ]]_    
 
 * [[Paulo Franchetti: «A poesia concreta e a questão da técnica»|Paulo Franchetti: «A poesia concreta e a questão da técnica»]]   
 _Instituto de Estudos Brasileiros FLUC_   
