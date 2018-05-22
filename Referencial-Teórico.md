@@ -39,5 +39,8 @@ _Jorge Luiz Antonio_
 _Flaviano Maciel Vieira_   
   
 ### Revistas
+* Artéria 40 anos - revista de poesia (Catálogo SP)   
+_[Espaço Líquido](https://issuu.com/espacoliquido/docs/a40_catalogo-sp_web)_
 ### Sites e blogs
+* [http://www.musarara.com.br/poesia-visual-ou-intersemiotica](http://www.musarara.com.br/poesia-visual-ou-intersemiotica)
 ### Vídeos
