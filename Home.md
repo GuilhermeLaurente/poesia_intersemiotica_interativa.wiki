@@ -3,3 +3,4 @@
 ### Resumo
 
 ### Palavras chave
+* Poesia Visual, Interatividade, Arte digital, Arduino, Processing
