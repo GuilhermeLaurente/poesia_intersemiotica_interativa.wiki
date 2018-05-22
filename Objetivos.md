@@ -3,8 +3,10 @@ Montar uma exposição de poesia intersemiótica a partir de releituras interati
 
 
 ### Objetivos Específicos
-* 
+* Selecionar as obras publicadas nas edições da Revista ARTÉRIA com potencialidades de interação
 
-*
+* Criar e registrar o processo de criação de obras autorais
 
-* Criar circuitos-sensores que possibilitem a interação com as obras
+* Desenvolver códigos que possibilitem a interação com as obras (software)
+
+* Criar circuitos-sensores que possibilitem a interação com as obras (hardware)
