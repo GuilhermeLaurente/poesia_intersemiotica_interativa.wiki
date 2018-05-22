@@ -52,15 +52,15 @@ _TV Cultura Digital_
 * [[Fábio Vieira - Poesia digital|Fábio Vieira - Poesia digital]]   
 _Café Filosófico TVU_   
 * [[FronteiraZ 18 - Lucio Agra - O futuro da poesia digital|Fronteiraz 18 - Lucio Agra - O futuro da poesia digital]]   
-_[[Revista FronteiraZ|Revista FronteiraZ]]_   
+_[Revista FronteiraZ](https://www.youtube.com/channel/UCM3Q_mD3xRXVkfxTHh2kPQg/featured)_   
 * [[Fronteiraz 18 - Lucio Agra - Poesia Concreta e Poesia Digital|Fronteiraz 18 - Lucio Agra - Poesia Concreta e Poesia Digital]]   
-_[[Revista FronteiraZ|Revista FronteiraZ]]_   
+_[Revista FronteiraZ](https://www.youtube.com/channel/UCM3Q_mD3xRXVkfxTHh2kPQg/featured)_   
 * [[Fronteiraz 18 - Lucio Agra - Estética, poética e ética no meio digital|Fronteiraz 18 - Lucio Agra - Estética, poética e ética no meio digital]]   
-_[[Revista FronteiraZ|Revista FronteiraZ]]_   
+_[Revista FronteiraZ](https://www.youtube.com/channel/UCM3Q_mD3xRXVkfxTHh2kPQg/featured)_   
 * [[Fronteiraz 18 - Lucio Agra - Poesia digital: tecnologia e estratégias de produção|Fronteiraz 18 - Lucio Agra - Poesia digital: tecnologia e estratégias de produção]]   
-_[[Revista FronteiraZ|Revista FronteiraZ]]_    
+_[Revista FronteiraZ](https://www.youtube.com/channel/UCM3Q_mD3xRXVkfxTHh2kPQg/featured)_   
 * [[Fronteiraz 18 - Lucio Agra - Poesia digital e outras artes: a performance|Fronteiraz 18 - Lucio Agra - Poesia digital e outras artes: a performance]]   
-_[[Revista FronteiraZ|Revista FronteiraZ]]_    
+_[Revista FronteiraZ](https://www.youtube.com/channel/UCM3Q_mD3xRXVkfxTHh2kPQg/featured)_   
 
 * [[Paulo Franchetti: «A poesia concreta e a questão da técnica»|Paulo Franchetti: «A poesia concreta e a questão da técnica»]]   
 _Instituto de Estudos Brasileiros FLUC_   
