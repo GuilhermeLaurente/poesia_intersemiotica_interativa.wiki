@@ -6,4 +6,4 @@ _trata do objeto de estudo da pesquisa. apresenta o “motivo” para que seja d
 
 ### Revista Artéria
 
-### Tecnologias Emergentes
+### Tecnologias Emergentes e interação
