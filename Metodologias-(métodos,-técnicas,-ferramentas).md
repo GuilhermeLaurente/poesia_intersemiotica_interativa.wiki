@@ -5,7 +5,9 @@
 
 ### Ferramentas
 * Arduino
+* Raspberry Pi ou Orange Pi
 * Processing
-* Java
 * Gimp
 * InkScape
+* GODOT
+* VPT7
