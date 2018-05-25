@@ -18,7 +18,7 @@ _Martha Carrer Cruz Gabriel_
 _Otávio Guimarães Tavares_
 * INQUIETUDO uma poética possível no Brasil dos anos 1970     
 _Renan Nuemberger_
-* A revista artéria: Uma amostragem das poéticas intersemióticas dos anos '70 aos '90     
+* [[A revista artéria: Uma amostragem das poéticas intersemióticas dos anos '70 aos '90| A revista artéria: Uma amostragem das poéticas intersemióticas dos anos '70 aos '90]]     
 _Eloah Franco de Freitas_
 * A escrita icônica: design gráfico, poesia visual e seus entrelaçamentos     
 _Mariana Eller Caetano_
