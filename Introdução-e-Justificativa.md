@@ -29,13 +29,23 @@ _Cassia Leticia Carrara Domiciano_
 _Cassia Leticia Carrara Domiciano_
 
 ### Revista Artéria
+> "Artéria abriu espaço para a
+experimentação e recebeu colaborações de significativo número de poetas,
+oferecendo uma amostragem representativa das poéticas intersemióticas
+desenvolvidas de forma experimental dos anos ’70 aos ’90."    
+> "Deixando uma grande liberdade para a expressão dos artistas, Artéria
+resultou em impressionante diversidade de conteúdos, formas de expressão
+e meios gráficos utilizados. Além disso, os poetas usaram a metalinguagem,
+dialogando com o Movimento Antropofágico, a poesia expressionista alemã,
+o Dadaísmo, o Expressionismo Abstrato norte-americano, a POP ART –
+assuntos estudados através das fontes mencionadas neste trabalho, para
+explicar suas relações com os poemas."   
+* _Eloah Franco de Freitas_
 
-### Tecnologias Emergentes e interação
-
-### Busca por novas linguagens poéticas
-
+### Tecnologias Emergentes e a Busca por novas linguagens poéticas
 > "E a poesia que aqui se situa não teme as mais avançadas tecnologias; transita pelos vários meios; poesia aberta às possibilidades-mil do hoje. POESIA INTERSEMIÓTICA MULTI/INTERMÍDIA: a POESIA DA ERA PÓS-VERSO."   
 > " utiliza vários códigos e meios e já é concebida para ser veiculada do papel ao CD ROM, passando pelo vídeo. Essa é a poesia que nos últimos vinte e cinco anos vem provando que a experimentação é companheira inseparável do exercício artístico. "   
 * _[[Omar Khouri|Omar Khouri]]_
 
-### Adaptação, valorização e registro de publicações independentes
+> " ...um tipo de produção como essa aparece precariamente sob a forma de livro convencional mas ela clama por uma outra forma de expressão enquanto texto, e sobretudo para ser lida enquanto presença para que ganhe corpo na leitura... "   
+* _Lucio Agra_
