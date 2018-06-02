@@ -71,8 +71,8 @@ _PROF. DR. Alamir Corrêa_
 _[Instituto de Estudos Brasileiros FLUC](https://www.youtube.com/channel/UCk7hl_CH48OrD27FzetiICQ)_   
 * [[Arteria 40 anos - revista de poesia|Arteria 40 anos - revista de poesia]]   
 _[Espaço Líquido](https://www.youtube.com/channel/UCVRHsrld7PZgDJab597fOaA)_  
-* [[Arteria 40 anos - revista de poesia|Arteria 40 anos - revista de poesia]]   
-_[Espaço Líquido](https://www.youtube.com/channel/UCVRHsrld7PZgDJab597fOaA)_  
+* [[Artéria: uma revista não periódica|Artéria: uma revista não periódica]]   
+_[Versus Anhembi Morumbi](https://www.youtube.com/channel/UCiSYAMgpeD534_PBWa4X8YQ)_  
 * [[Arteria 40 anos - revista de poesia|Arteria 40 anos - revista de poesia]]   
 _[Espaço Líquido](https://www.youtube.com/channel/UCVRHsrld7PZgDJab597fOaA)_  
 * [[Arteria 40 anos - revista de poesia|Arteria 40 anos - revista de poesia]]   
