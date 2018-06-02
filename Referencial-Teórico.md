@@ -73,11 +73,7 @@ _[Instituto de Estudos Brasileiros FLUC](https://www.youtube.com/channel/UCk7hl_
 _[Espaço Líquido](https://www.youtube.com/channel/UCVRHsrld7PZgDJab597fOaA)_  
 * [[Artéria: uma revista não periódica|Artéria: uma revista não periódica]]   
 _[Versus Anhembi Morumbi](https://www.youtube.com/channel/UCiSYAMgpeD534_PBWa4X8YQ)_  
-* [[Arteria 40 anos - revista de poesia|Arteria 40 anos - revista de poesia]]   
-_[Espaço Líquido](https://www.youtube.com/channel/UCVRHsrld7PZgDJab597fOaA)_  
-* [[Arteria 40 anos - revista de poesia|Arteria 40 anos - revista de poesia]]   
-_[Espaço Líquido](https://www.youtube.com/channel/UCVRHsrld7PZgDJab597fOaA)_  
-* [[Arteria 40 anos - revista de poesia|Arteria 40 anos - revista de poesia]]   
-_[Espaço Líquido](https://www.youtube.com/channel/UCVRHsrld7PZgDJab597fOaA)_  
-* [[Arteria 40 anos - revista de poesia|Arteria 40 anos - revista de poesia]]   
-_[Espaço Líquido](https://www.youtube.com/channel/UCVRHsrld7PZgDJab597fOaA)_  
+* [[Curta Artes: Poesia Visual (Parte 1)|Curta Artes: Poesia Visual (Parte 1)]]   
+_[SescTV](https://www.youtube.com/channel/UCVfUt709AYXDv_ylpkXu8kg)_  
+* [[Curta Artes: Poesia Visual (Parte 2)|Curta Artes: Poesia Visual (Parte 2)]]   
+_[SescTV](https://www.youtube.com/channel/UCVfUt709AYXDv_ylpkXu8kg)_  
