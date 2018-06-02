@@ -69,3 +69,15 @@ _[Revista FronteiraZ](https://www.youtube.com/channel/UCM3Q_mD3xRXVkfxTHh2kPQg/f
 _PROF. DR. Alamir Corrêa_
 * [[Paulo Franchetti: «A poesia concreta e a questão da técnica»|Paulo Franchetti: «A poesia concreta e a questão da técnica»]]   
 _[Instituto de Estudos Brasileiros FLUC](https://www.youtube.com/channel/UCk7hl_CH48OrD27FzetiICQ)_   
+* [[Arteria 40 anos - revista de poesia|Arteria 40 anos - revista de poesia]]   
+_[Espaço Líquido](https://www.youtube.com/channel/UCVRHsrld7PZgDJab597fOaA)_  
+* [[Arteria 40 anos - revista de poesia|Arteria 40 anos - revista de poesia]]   
+_[Espaço Líquido](https://www.youtube.com/channel/UCVRHsrld7PZgDJab597fOaA)_  
+* [[Arteria 40 anos - revista de poesia|Arteria 40 anos - revista de poesia]]   
+_[Espaço Líquido](https://www.youtube.com/channel/UCVRHsrld7PZgDJab597fOaA)_  
+* [[Arteria 40 anos - revista de poesia|Arteria 40 anos - revista de poesia]]   
+_[Espaço Líquido](https://www.youtube.com/channel/UCVRHsrld7PZgDJab597fOaA)_  
+* [[Arteria 40 anos - revista de poesia|Arteria 40 anos - revista de poesia]]   
+_[Espaço Líquido](https://www.youtube.com/channel/UCVRHsrld7PZgDJab597fOaA)_  
+* [[Arteria 40 anos - revista de poesia|Arteria 40 anos - revista de poesia]]   
+_[Espaço Líquido](https://www.youtube.com/channel/UCVRHsrld7PZgDJab597fOaA)_  
