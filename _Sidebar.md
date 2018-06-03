@@ -1,4 +1,5 @@
 ### Índice
+* [Resumo](https://github.com/GuilhermeLaurente/poesia_intersemiotica_interativa/wiki)   
 * [[Introdução e Justificativa|Introdução e Justificativa]]   
 * [[Referencial Teórico|Referencial Teórico]]   
 * [[Objetivos|Objetivos]]   
