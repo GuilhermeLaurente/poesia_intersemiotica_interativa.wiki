@@ -10,5 +10,3 @@ Montar uma exposição de poesia intersemiótica a partir de releituras interati
 * Desenvolver códigos que possibilitem a interação com as obras (software)
 
 * Criar circuitos-sensores que possibilitem a interação com as obras (hardware)   
-
-[[objetivos|### Objetivo Geral]]
